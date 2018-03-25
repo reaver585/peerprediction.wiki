@@ -1,22 +1,22 @@
 ## Contents:
 
-* [class peerprediction.mechanisms.SubjectiveOA](#class-peerpredictionmechanismssubjectiveoareports-beliefs-samplingfalse-num_samp1000))
+* [class peerprediction.mechanisms.SubjectiveOA](#class-peerpredictionmechanismssubjectiveoareports-beliefs-samplingfalse-num_samp1000)
 
-* [class peerprediction.mechanisms.SubjectiveSM](class-peerprediction.mechanisms.SubjectiveSM(reports,-beliefs,-sampling=False,-num_samp=1000))
+* [class peerprediction.mechanisms.SubjectiveSM](#class-peerpredictionmechanismssubjectivesmreports-beliefs-samplingfalse-num_samp1000)
 
-* [class peerprediction.mechanisms.SubjectiveDG](class-peerprediction.mechanisms.SubjectiveDG(reports,-beliefs,-sampling=False,-num_samp=100000))
+* [class peerprediction.mechanisms.SubjectiveDG](#class-peerpredictionmechanismssubjectivedgreports-beliefs-samplingfalse-num_samp100000)
 
-* [class peerprediction.aggregation.SpectralMetaLearner](class-peerprediction.aggregation.SpectralMetaLearner())
+* [class peerprediction.aggregation.SpectralMetaLearner](#class-peerpredictionaggregationspectralmetalearner)
 
-* [class peerprediction.aggregation.HGCM](class-peerprediction.aggregation.HGCM(adapt=1000,-iterations=1000,-chains=4,-thin=1,-progress_bar=True,-threads=1))
+* [class peerprediction.aggregation.HGCM](#class-peerpredictionaggregationhgcmadapt1000-iterations1000-chains4-thin1-progress_bartrue-threads1)
 
-* [class peerprediction.aggregation.TwoCoinModel](class-peerprediction.aggregation.TwoCoinModel(epsilon=0.01,-iterations=10000))
+* [class peerprediction.aggregation.TwoCoinModel](#class-peerpredictionaggregationtwocoinmodelepsilon001-iterations10000)
 
-* [class peerprediction.aggregation.SubjectiveAggregator](class-peerprediction.aggregation.SubjectiveAggregator(reports,-beliefs,-agg,-sampler='simple',-n_sampled_peers=100,-inner_loops=1,-**kwargs))
+* [class peerprediction.aggregation.SubjectiveAggregator](#class-peerpredictionaggregationsubjectiveaggregatorreports-beliefs-agg-samplersimple-n_sampled_peers100-inner_loops1-kwargs)
 
-* [class peerprediction.aggregation.AggregationMechanism](class-peerprediction.aggregation.AggregationMechanism(reports,-agg,-**kwargs))
+* [class peerprediction.aggregation.AggregationMechanism](#class-peerpredictionaggregationaggregationmechanismreports-agg-kwargs)
 
-* [module peerprediction.tools.Simplex](module-peerprediction.tools.Simplex)
+* [module peerprediction.tools.Simplex](#module-peerpredictiontoolssimplex)
 
 ***
 
