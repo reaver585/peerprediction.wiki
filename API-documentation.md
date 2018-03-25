@@ -1,8 +1,4 @@
-## API documentation
-
-***
-
-### Contents:
+## Contents:
 
 * [class peerprediction.mechanisms.SubjectiveOA](class-peerprediction.mechanisms.SubjectiveOA(reports,-beliefs,-sampling=False,-num_samp=1000)])
 
