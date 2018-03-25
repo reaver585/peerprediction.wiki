@@ -1,6 +1,6 @@
 ## Contents:
 
-* [class peerprediction.mechanisms.SubjectiveOA](class-peerprediction.mechanisms.SubjectiveOA(reports,-beliefs,-sampling=False,-num_samp=1088800))
+* [class peerprediction.mechanisms.SubjectiveOA](###-class-peerprediction.mechanisms.SubjectiveOA(reports,-beliefs,-sampling=False,-num_samp=1088800))
 
 * [class peerprediction.mechanisms.SubjectiveSM](class-peerprediction.mechanisms.SubjectiveSM(reports,-beliefs,-sampling=False,-num_samp=1000))
 
