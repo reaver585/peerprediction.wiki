@@ -309,7 +309,7 @@ Aggregation algorithm TwoCoinModel. Employs classical EM algorithm for maximizin
     <td><b>epsilon:</b> non-negative float (default=0.01)</td>
   </tr>
   <tr>
-    <td>Convergence threshold for Expectation-Maximization algorithm. EM algorithm converges if 1-norm of _dif_ is less than epsilon. _dif_ is defined as mu_t - m_{t-1}, where m_t is a vector of posterior estimates at current iteration, and m_{t-1} is a vector of posterior estimates at previous iteration.</td>
+    <td>Convergence threshold for Expectation-Maximization algorithm. EM algorithm converges if 1-norm of <i>diff<\i> is less than epsilon. <i>diff<\i> is defined as mu<sub>t</sub> - mu<sub>t-1</sub>, where mu<sub>t</sub> is a vector of posterior estimates at current iteration, and mu<sub>t-1</sub> is a vector of posterior estimates at previous iteration.</td>
   </tr>
   <tr>
     <td><b>iterations:</b> non-negative integer (default=10000)</td>
