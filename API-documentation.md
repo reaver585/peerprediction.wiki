@@ -385,7 +385,7 @@ Evaluates subjective truthfulness of peer prediction mechanisms using aggregatio
     <td>Method of sampling virtual peers for current agent according to her beliefs. If ’simple’ then peers will be sampled i.i.d. from Bernoulli process. If ’smart_v1’ then original dataset of reports will be used to emulate peers. In ’smart_v1’ we expand the original dataset and flip as few reports as possible such that they converge to current agent’s belief.</td>
   </tr>
   <tr>
-    <td>b>n_sampled_peers:</b> non-negative integer (default=100)</td>
+    <td><b>n_sampled_peers:</b> non-negative integer (default=100)</td>
   </tr>
   <tr>
     <td>Number of virtual peers to sample for each of the actual agents.</td>
